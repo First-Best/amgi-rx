@@ -2,7 +2,7 @@
  * 앱 화면은 먼저 인터넷에서 새로 받아 보고(2.5초 안에), 안 되면 저장해 둔 것을 연다.
  * 달력 파일(.ics)은 건드리지 않는다.
  */
-var CACHE = 'amgirx-802d431978';
+var CACHE = 'amgirx-1182b94365';
 var ASSETS = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-192.png", "icons/maskable-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png", "icons/favicon-64.png"];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(ASSETS); }).then(function () { return self.skipWaiting(); }));
